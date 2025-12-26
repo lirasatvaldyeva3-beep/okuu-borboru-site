@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="ky">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Окуу борбору “Билим” — Байланыш</title>
+  <link rel="stylesheet" href="main.css" />
+</head>
+<body>
+<header class="sitebar">
+  <div class="wrap sitebar__row">
+    <div class="logo"><span class="logo__dot"></span>Окуу борбору “Билим”</div>
+    <nav class="menu">
+      <a href="index.html">Башкы бет</a>
+      <a href="about.html">Биз жөнүндө</a>
+      <a href="courses.html">Курстар</a>
+      <a class="is-current" href="contact.html">Байланыш</a>
+    </nav>
+  </div>
+</header>
+
+<main class="hero">
+  <div class="wrap">
+    <div class="panel">
+      <h1>Байланыш</h1>
+      <p>
+        Төмөнкү форма курстук иш үчүн мисал катары берилди. Сервердик бөлүк кошулбагандыктан,
+        “Жөнөтүү” баскычы маалыматты реалдуу жөнөтпөйт, бирок форма түзүлүшү жана стилдөө толук көрсөтүлөт.
+      </p>
+    </div>
+
+    <div class="form">
+      <form>
+        <label for="fullname">Аты-жөнү</label>
+        <input id="fullname" type="text" placeholder="Атыңызды толтуруңуз" required>
+
+        <label for="phone">Телефон</label>
+        <input id="phone" type="tel" placeholder="+996 (___) ___-___" required>
+
+        <label for="interest">Кызыктырган курс</label>
+        <select id="interest" required>
+          <option value="">Тандаңыз</option>
+          <option>Компьютер сабаттуулугу</option>
+          <option>MS Office</option>
+          <option>HTML + CSS</option>
+        </select>
+
+        <label for="note">Кошумча суроо</label>
+        <textarea id="note" rows="5" placeholder="Билдирүүңүздү жазыңыз..." required></textarea>
+
+        <button class="btn" type="submit">Жөнөтүү</button>
+      </form>
+    </div>
+
+    <div class="cards" style="margin-top:14px;">
+      <div class="card">
+        <h3>Дарек (мисал)</h3>
+        <p>Бишкек ш., ___ көч., ___</p>
+      </div>
+      <div class="card">
+        <h3>Байланыш (мисал)</h3>
+        <p>+996 (___) ___-___</p>
+      </div>
+      <div class="card">
+        <h3>Электрондук почта</h3>
+        <p>bilim.center@mail.com</p>
+      </div>
+    </div>
+
+    <p class="footer">© 2025. Окуу борбору “Билим”.</p>
+  </div>
+</main>
+</body>
+</html>
